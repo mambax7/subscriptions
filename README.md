@@ -1,6 +1,8 @@
 ![alt XOOPS CMS](https://xoops.org/images/logoXoops4GithubRepository.png)
 # Subscriptions — Paid Memberships & Service Subscriptions for XOOPS
 
+> **Preview for XOOPS 4.0, not for live payments.** The module is being rebuilt on a shared payment service. Please do not use it on a public site yet.
+
 [![Version](https://img.shields.io/badge/version-1.0.0--beta.1-blue.svg)](CHANGELOG.md)
 [![PHP](https://img.shields.io/badge/php-%3E%3D8.2-8892BF.svg)](https://php.net)
 [![XOOPS](https://img.shields.io/badge/xoops-%3E%3D2.5.12-brightgreen.svg)](https://xoops.org)
